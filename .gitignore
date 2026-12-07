@@ -1,0 +1,7 @@
+.venv/
+dados/
+anaconda_projects/
+.ipynb_checkpoints/
+__pycache__/
+*.db
+*.xlsx
